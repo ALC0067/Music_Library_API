@@ -50,4 +50,4 @@ gem "jwt"
 
 gem "rack-cors"
 
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
